@@ -1,0 +1,23 @@
+{
+  "should_trigger": [
+    "Que lendas e jogos tradicionais tem a Madeira? Quero explicar a participantes de outros países.",
+    "Preciso de levar um objeto com uma história de 1 minuto para um Erasmus sobre património. Ajudas-me?",
+    "Quero entrevistar a minha avó sobre as festas e comidas da nossa freguesia. Como faço?",
+    "Faz-me um pacote de património da minha terra, com fontes e marcando o que é lenda.",
+    "What traditional games and food from Portugal could I present at a heritage youth exchange?",
+    "Escreve-me a história de 1 minuto em inglês para o objeto que levo para o Museum in a Suitcase.",
+    "Vou entrevistar idosos turcos com um intérprete num Erasmus. Que perguntas faço e como peço autorização?",
+    "Faz a ficha do jogo da malha em inglês, com uma variante inclusiva.",
+    "Como comparo o nosso bolo de mel com os doces dos outros países sem parecer que o nosso é o melhor?",
+    "Um amigo vai à Madeira: conta-me umas histórias das levadas com fonte.",
+    "Porque é que se chama «chavelha» a quem é de Câmara de Lobos?",
+    "Onde posso pesquisar as tradições e a comida típica de uma aldeia na Polónia?"
+  ],
+  "should_not_trigger": [
+    "Quem eram os meus bisavós? Procuro o batismo em Câmara de Lobos.",
+    "Recomenda-me restaurantes no Funchal e horários.",
+    "Escreve um script Python para ler um CSV.",
+    "Faz-me um post de Instagram sobre ETFs.",
+    "Quanto custa o voo de Lisboa para Ankara em janeiro?"
+  ]
+}
