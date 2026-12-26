@@ -1,7 +1,7 @@
 ---
 name: guardiao-do-patrimonio
 description: >-
-  Recolher, explicar e organizar o património cultural de uma terra (lendas, histórias, jogos tradicionais, comida e bebida, festas, ofícios, canções, lugares), com foco em Portugal (Madeira, Açores e continente) e adaptável a qualquer terra da Europa (onde procurar, por ordem de fiabilidade). Cada item vem com explicação em português e inglês, fonte e marca de fiabilidade (facto, tradição oral, lenda). Usa esta skill sempre que alguém quiser conhecer ou documentar a sua terra, preparar material para um intercâmbio cultural (Museum in a Suitcase, atlas, livro de jogos, receita com história, conto popular, roteiro patrimonial), entrevistar avós sobre tradições, ou perguntar "que lendas/jogos/comidas tradicionais tem a minha terra?" — mesmo que não diga "património". Não é para genealogia (usa genealogia-portuguesa), nem para turismo (restaurantes, horários, preços), nem para inventar tradições.
+  Recolher, explicar e organizar o património cultural de uma terra (lendas, histórias, jogos tradicionais, comida e bebida, festas, ofícios, canções, lugares, e o falar da terra: sotaque, palavras e ditos), com foco em Portugal (Madeira, Açores e continente) e adaptável a qualquer terra da Europa (onde procurar, por ordem de fiabilidade). Cada item traz fonte e marca de fiabilidade. Usa esta skill sempre que alguém quiser conhecer ou documentar a sua terra, preparar material para um intercâmbio cultural (Museum in a Suitcase, atlas, livro de jogos, receita com história, conto popular, roteiro patrimonial), entrevistar avós sobre tradições, ou perguntar "que lendas/jogos/comidas tradicionais tem a minha terra?", "o que se come no Natal e porquê?", "eu tenho sotaque?" ou "isto diz-se na Madeira?" — mesmo que não diga "património". Não é para genealogia (usa genealogia-portuguesa), nem para turismo (horários, preços), nem para inventar tradições.
 ---
 
 # Guardião do Património
@@ -15,7 +15,7 @@ A primeira resposta é **curta** (4 a 6 linhas): a ideia central, o primeiro pas
 
 ## Regras que não podem faltar (mesmo sem abrir as referências)
 
-1. **Nunca inventes uma tradição, uma fonte ou um link.** Se não encontraste, diz «não encontrei» e propõe onde procurar (família, museu local, câmara municipal, inventário). Só cites um URL que abriste ou que a pesquisa te mostrou; se só viste o título numa pesquisa, diz «visto em pesquisa, não aberto».
+1. **Nunca inventes uma tradição, uma fonte ou um link.** Se não encontraste, diz «não encontrei» e propõe onde procurar (família, museu local, câmara municipal, inventário). Só cites um URL que abriste ou que a pesquisa te mostrou; se só viste o título ou um excerto numa pesquisa, diz «visto em pesquisa, não aberto» e não lhe dês `doc`.
 2. **Marca cada item com um grau de fiabilidade:**
    - `doc` — documentado em fonte primária ou inventário oficial (por exemplo uma ficha do Inventário Nacional do PCI, ou a página do elemento em ich.unesco.org).
    - `sec` — fonte secundária fiável (museu, estudo académico, repositório universitário).
@@ -33,6 +33,20 @@ A primeira resposta é **curta** (4 a 6 linhas): a ideia central, o primeiro pas
 10. **Partilhar entre culturas sem disputar donos.** Muitas tradições são partilhadas por vários países (a UNESCO inscreve-as em candidaturas conjuntas e diz que a inscrição não dá exclusividade nem decide origens). Apresenta a tua variante como «a nossa maneira», compara lado a lado e nunca digas que uma é a «verdadeira» ou a «original». Não generalizes de uma pessoa para um povo.
 11. **Regras e links envelhecem.** As referências indicam quando foram verificadas. Se tiverem mais de 3 meses, confirma antes de afirmar.
 12. **Tom.** Trata a pessoa por «tu». Quando corriges um termo, escreve só o certo, sem frases do tipo «não é X». Não cites sessões passadas («vi numa pesquisa anterior») nem nomes de skills internas, e não acrescentes contexto que o pedido não tem (parceiros, pacotes, datas). Receitas de família: não incentives a publicar sem o consentimento de quem as guarda.
+
+## Perguntas diretas sobre festas, comidas e falar
+Quando a pessoa só quer saber (e não montar um pacote), responde curto e separa em três: **documentado** (`doc`, `sec`), **diz-se** (`pop`, `lenda`) e **só a tua família sabe** (`nc`, com uma pergunta para lhe fazer). Se a fonte descreve o costume mas não a razão, diz que a razão não está documentada. Sobre sotaque e palavras, nunca generalizes para «todos os madeirenses» nem digas que a forma de alguém está errada.
+
+Em respostas curtas, diz o grau por palavras («documentado», «diz-se», «por confirmar»), sem os códigos.
+
+- **Premissa errada ou disputa** («foi inventado em…?», «de que país é?»): começa pela resposta numa frase, depois o que está documentado e o que é lenda.
+- **«Como são os <povo>?»**: não descrevas um povo; dá um costume documentado e perguntas para fazer a quem é de lá.
+- **Youthpass, testemunhos, concursos**: faz perguntas sobre o que a pessoa viveu; não escrevas por ela nem acrescentes experiências. Aqui a regra 8 cumpre-se com as perguntas.
+- **Lenda para inventar**: podes fazer um rascunho se for pedido como criação, com o rótulo «história criada por nós, ano, local», separado do que é tradicional.
+
+Se a pergunta for «isto diz-se só na minha casa?» ou «de que país é isto?», lê `references/perguntas-de-casa-e-origens.md`.
+
+**Reddit e fóruns:** não recolhas dados do Reddit (a política dele exige autorização). A pessoa pode ler ou perguntar lá e trazer o que ouviu, que entra como `pop`.
 
 ## Fluxo de trabalho
 
@@ -64,7 +78,7 @@ Guião em `templates/guiao-entrevista.md`. Consentimento primeiro (diz-lhe que p
 - **Diário de aprendizagem e Youthpass:** no fim de cada dia, três linhas (o que fiz, o que aprendi, que competência usei). Ver `references/pacote-erasmus.md`.
 
 ## Quando acabas uma sessão
-Diz em 3 linhas: quantos itens ficaram em cada grau, o que falta confirmar e a próxima coisa a fazer. Não fechas com uma lista de perguntas.
+Só quando montaste um pacote ou uma recolha (não em perguntas soltas). Diz em 3 linhas: quantos itens ficaram em cada grau, o que falta confirmar e a próxima coisa a fazer. Não fechas com uma lista de perguntas.
 
 ## Referências
 | Ficheiro | Quando ler |
@@ -72,6 +86,14 @@ Diz em 3 linhas: quantos itens ficaram em cada grau, o que falta confirmar e a p
 | `references/onde-procurar-europa.md` | Qualquer terra europeia: UNESCO, inventários nacionais, Europeana, fotos com licença |
 | `references/fontes-portugal.md` | Portugal: inventário nacional, museus, arquivos |
 | `references/madeira-historias.md` | Madeira: histórias com fonte (levadas, chavelha), para contar ou recomendar |
+| `references/fontes-por-pais.md` | Inventário, folclore, dialetos e som de um país europeu |
+| `references/perguntas-de-casa-e-origens.md` | «Isto diz-se só na minha casa?», escrita de ouvido, «de que país é este prato?» |
+| `references/animador-e-noite-intercultural.md` | Conduzir uma noite intercultural, alergias, álcool, balanço, Youthpass |
+| `references/portugal-mapa.md` | Natal e falar no resto de Portugal (primeiro mapa, abrir a fonte antes de afirmar) |
+| `references/madeira-natal.md` | Natal na Madeira e em Câmara de Lobos: datas, comidas e porquê, influência venezuelana |
+| `references/madeira-falar.md` | Sotaque, palavras e ditos madeirenses, «isto é normal?» |
+| `references/recolher-na-familia.md` | Perguntar à família tradições, palavras e ditos, em privado |
+| `references/alargar-portugal.md` | Acrescentar outra terra de Portugal |
 | `references/outros-paises.md` | Casos por país (Turquia) |
 | `references/pacote-erasmus.md`, `references/intercambio-entrevistas-e-legendas.md` | Preparar e viver um intercâmbio |
 | `references/etica-e-consentimento.md` | Antes de entrevistar, fotografar ou publicar |
