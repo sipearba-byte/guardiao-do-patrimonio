@@ -14,7 +14,7 @@
 - **O que diz o dicionário** (Priberam): *chavelha* é o nome de uma pequena embarcação de pesca tradicional dos pescadores de Câmara de Lobos, e, informalmente, o natural ou habitante de Câmara de Lobos. **A etimologia é obscura.** (A palavra tem outro sentido, sem relação: a peça de madeira do carro e do arado, do latim *clavicula*.)
 - **A explicação popular:** numa entrevista de 2017, um madeirense diz que os barcos de Câmara de Lobos têm esse nome e que o nome se alargou, no uso do dia a dia, a quem fala «mesmo madeirense». Isto é `pop` (testemunho de uma pessoa), não uma tese linguística.
 - **O que podes dizer:** «o nome vem dos barcos de Câmara de Lobos, segundo o uso popular; a origem da palavra nesse sentido não está esclarecida». **Não digas** «chavelha vem de…» como facto.
-- **Sobre o sotaque:** o sotaque madeirense varia de sítio para sítio da ilha (a orografia criou «micro-dialetos»). Não tenho uma fonte aberta que descreva o «sotaque chavelha» como variedade própria: se for tema para o teu trabalho, procura estudos de dialetologia e recolhe falantes, marcando `oral`.
+- **Sobre o sotaque:** ver `madeira-falar.md`.
 
 ## Mais histórias para recolher (com a tua família)
 Sem fonte aberta nesta ronda: marca `nc` até recolheres. Ideias: as charolas e o Espírito Santo, o bolo de mel, o bailinho, o pão-caseiro, a pesca do espada, os poios, as procissões de Câmara de Lobos. Ver também `examples/madeira-v0.md`.
